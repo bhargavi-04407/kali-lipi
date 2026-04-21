@@ -1,0 +1,5 @@
+{
+  "name": "ಕಲಿ-ಲಿಪಿ (Kali-Lipi)",
+  "description": "A Kannada-first language learning app for English and Hindi with AI tutoring and voice features.",
+  "requestFramePermissions": ["microphone"]
+}
